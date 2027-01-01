@@ -20,4 +20,12 @@ BAVI is an idea by Emanuele Borgognone, director, video engineer and editor. It 
 
 More at [www.emanueleborgognone.com/bavi](https://www.emanueleborgognone.com/bavi)
 
-© 2027 Emanuele Borgognone. All rights reserved.
+## Terms of use
+
+© 2026-2027 Emanuele Borgognone. All rights reserved.
+
+Free to use, including for work. You may share only the original setup file, free of charge and unmodified. You may not sell it, or publish a modified or renamed version.
+
+The program is provided as is, without warranty. Measurements are an aid: the final check is up to whoever delivers or broadcasts the file. To the extent permitted by law, the author is not liable for damage resulting from its use.
+
+This software uses libraries from the FFmpeg project under the LGPL, and other components that belong to their respective authors. Their own licenses, found in the `Licenses` folder, apply to them and take precedence over these terms. The FFmpeg and OpenAL Soft source code is available with each release on the [Releases](https://github.com/emanueleborgognone/BAVI-Media-Player/releases) page.
