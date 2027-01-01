@@ -1,9 +1,9 @@
 # BAVI Media Player
 
-Player video e audio per professionisti, per Windows. Gratuito.
+Professional video and audio player for Windows. Free.
 
-**Non ancora disponibile.** Quando uscirà, il file da scaricare sarà `BAVI-Media-Player-Setup.exe`, in questa pagina alla voce "Releases".
+To install it, download `BAVI-Media-Player-Setup.exe` from [Releases](https://github.com/emanueleborgognone/BAVI-Media-Player/releases/latest).
 
-Ideato da Emanuele Borgognone: [www.emanueleborgognone.com](https://www.emanueleborgognone.com)
+Created by Emanuele Borgognone: [www.emanueleborgognone.com/bavi](https://www.emanueleborgognone.com/bavi)
 
-© 2027 Emanuele Borgognone. Tutti i diritti riservati.
+© 2027 Emanuele Borgognone. All rights reserved.
